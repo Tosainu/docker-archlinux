@@ -22,7 +22,7 @@ ADD --checksum=sha256:f2a7250f2a2b77542f82f4219b2bae7895f27b3dcfdf350b497e2be306
 FROM $PACMAN_KEYRING AS keyring
 
 
-FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS rootfs
+FROM alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS rootfs
 RUN apk add --no-cache pacman
 COPY --link pacman.conf /
 ARG PACMAN_ARCH=auto
